@@ -17,17 +17,17 @@ MP Utils is a library I made with two simple purposes, the first one being tryin
 
 <a name="whatCanIdo"></a>
 ## What can I do?
- - Create [GUIs](../GUIs) in one line:
-   - [One-page GUIs](../GUIs#simpleGUIs)
-   - [Paginated GUIs](../GUIs#paginatedGUIs) with unlimited number of pages
-   - Manage [what happens when a GUI is clicked](../GUIs#clickEvent)
+ - Create [GUIs](https://github.com/alfonsoLeandro/MPUtils/wiki/GUIs) in one line:
+   - [One-page GUIs](https://github.com/alfonsoLeandro/MPUtils/wiki/GUIs#simpleGUIs)
+   - [Paginated GUIs](https://github.com/alfonsoLeandro/MPUtils/wiki/GUIs#paginatedGUIs) with unlimited number of pages
+   - Manage [what happens when a GUI is clicked](https://github.com/alfonsoLeandro/MPUtils/wiki/GUIs#clickEvent)
  - [Strings](../Strings):
    - Apply color to a string with a simple method
 
 <a name="HowCanIdo"></a>
 ## How can I do it?
- - [How to create a GUI](../GUIs#howTo) wiki page.
- - [How to colorize a String](../Strings#howTo) wiki page.
+ - [How to create a GUI](https://github.com/alfonsoLeandro/MPUtils/wiki/GUIs#howTo) wiki page.
+ - [How to colorize a String](https://github.com/alfonsoLeandro/MPUtils/wiki/Strings#howTo) wiki page.
 
 <a name="help"></a>
 ## Need more help?
