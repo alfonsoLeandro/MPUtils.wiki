@@ -18,16 +18,16 @@ MP Utils is a library I made with two simple purposes, the first one being tryin
 <a name="whatCanIdo"></a>
 ## What can I do?
  - Create [GUIs](../GUIs) in one line:
-   - [One-page GUIs](../GUIs/#simpleGUIs)
-   - [Paginated GUIs](../GUIs/#paginatedGUIs) with unlimited number of pages
-   - Manage [what happens when a GUI is clicked](../GUIs/#clickEvent)
+   - [One-page GUIs](../GUIs#simpleGUIs)
+   - [Paginated GUIs](../GUIs#paginatedGUIs) with unlimited number of pages
+   - Manage [what happens when a GUI is clicked](../GUIs#clickEvent)
  - [Strings](../Strings):
    - Apply color to a string with a simple method
 
 <a name="HowCanIdo"></a>
 ## How can I do it?
- - [How to create a GUI](../GUIs/#howTo) wiki page.
- - [How to colorize a String](../Strings/#howTo) wiki page.
+ - [How to create a GUI](../GUIs#howTo) wiki page.
+ - [How to colorize a String](../Strings#howTo) wiki page.
 
 <a name="help"></a>
 ## Need more help?
